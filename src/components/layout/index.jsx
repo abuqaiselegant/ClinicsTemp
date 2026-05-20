@@ -157,10 +157,12 @@ export const Footer = ({ openBooking }) => (
     <div className="border-t border-white/10">
       <div className="max-w-[1200px] mx-auto px-6 lg:px-8 py-5 flex flex-col md:flex-row items-center justify-between gap-3 t-small text-white/60">
         <div>© 2026 Brightleaf Dental. All rights reserved.</div>
-        <div className="flex gap-5">
+        <div className="flex items-center gap-5">
           <a href="#" className="hover:text-white">Privacy</a>
           <a href="#" className="hover:text-white">Terms</a>
           <a href="#" className="hover:text-white">Accessibility</a>
+          <span className="text-white/30">·</span>
+          <span>Designed by <span className="text-white/80 font-medium">Synkris</span></span>
         </div>
       </div>
     </div>
